@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#3159ce">
+  <meta name="description" content="基于五釜工艺流程原文第98至103页制作的离线学习手册，含交互流程图、工艺精读、记忆卡片、随机组卷与错题复习。">
+  <title>五釜工艺学习手册</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%233159ce'/%3E%3Cpath d='M15 9v5m10-5v5M12 15h16v12q-8 7-16 0zM20 14v16m-5-7h10' fill='none' stroke='white' stroke-width='2.5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到学习内容</a>
+  <div id="app"></div>
+  <dialog id="search-dialog" class="search-dialog" aria-labelledby="search-title"></dialog>
+  <dialog id="source-dialog" class="source-dialog" aria-label="查看原文"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript>请启用浏览器 JavaScript，以使用流程学习和练习功能。你也可以直接打开 assets/source.pdf 阅读原文。</noscript>
+</body>
+</html>
